@@ -1,0 +1,214 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  background: #f8f9fc;
+  font-family: "Poppins", sans-serif;
+}
+
+.maintenance-main {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.maintenance-main header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.maintenance-main header p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* الإحصائيات */
+.issue-cards-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.issue-card {
+  flex: 1;
+  min-width: 200px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.issue-title {
+  font-size: 14px;
+  color: #666;
+}
+
+.issue-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+}
+
+.issue-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+/* فلاتر البحث */
+.filters-row {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.search-box {
+  flex: 1;
+  position: relative;
+}
+
+.search-box input {
+  width: 95%;
+  padding: 10px 15px 10px 40px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+.filters-row select,
+.filters-row input[type="text"] {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  background: #fff;
+}
+
+/* جدول المشكلات */
+.issues-table-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+.issues-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.issues-table th {
+  color: #666;
+  text-align: left;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.issues-table td {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.issue-id {
+  color: #3a2de4;
+  font-weight: 600;
+}
+
+.issue-status {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-new {
+  background: #fffbe6;
+  color: #ffb400;
+}
+.status-progress {
+  background: #e6f0ff;
+  color: #007bff;
+}
+.status-resolved {
+  background: #e6ffe6;
+  color: #28a745;
+}
+
+.view-link {
+  color: #3a2de4;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* الرسوم البيانية */
+.charts-row {
+  display: flex;
+  gap: 20px;
+}
+
+.chart-card {
+  flex: 1;
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.chart-header h3 {
+  font-size: 16px;
+  color: #333;
+  font-weight: 600;
+}
+
+.chart-menu-icon {
+  color: #999;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.chart-placeholder {
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ccc;
+  font-style: italic;
+}
+
+.chart-card {
+  height: 330px;
+  display: flex;
+  flex-direction: column;
+}
+
+.recharts-wrapper {
+  margin-top: 10px;
+}

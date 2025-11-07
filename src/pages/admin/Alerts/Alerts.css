@@ -1,0 +1,244 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" );
+
+/* General Layout (Shared with Dashboard) */
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  background: #f8f9fc;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Sidebar (Copied from previous designs for consistency) */
+.sidebar {
+  width: 260px;
+  background: #3a2de4;
+  color: white;
+  padding: 20px 0;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-logo {
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.sidebar-subtitle {
+  font-size: 14px;
+  text-align: center;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0 20px;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+  font-weight: 500;
+}
+
+.sidebar li svg {
+  font-size: 18px;
+}
+
+.sidebar li:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar li.active {
+  background: white;
+  color: #3a2de4;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar li.has-submenu {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sidebar li.has-submenu .submenu-arrow {
+  font-size: 12px;
+  transform: rotate(90deg);
+}
+
+/* Main Content */
+.alerts-main {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.alerts-main header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.alerts-main header p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Filter Alerts Section */
+.filter-alerts-section {
+  margin-bottom: 30px;
+}
+
+.filter-alerts-section h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.filter-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.filter-btn {
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: white;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s, border-color 0.3s, color 0.3s;
+}
+
+.filter-btn.active {
+  background: #3a2de4;
+  color: white;
+  border-color: #3a2de4;
+}
+
+.mark-read-btn {
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: none;
+  background: #3a2de4;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.3s;
+}
+
+.mark-read-btn:hover {
+  background: #2a1dbf;
+}
+
+/* Alerts List */
+.alerts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.alert-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  border-left: 5px solid; /* سيتم تعيين اللون عبر الخاصية style */
+  position: relative;
+  transition: background 0.3s;
+}
+
+.alert-card.unread {
+  background: #f7f9ff; /* خلفية فاتحة للتنبيهات غير المقروءة */
+}
+
+.alert-icon-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.alert-content {
+  flex-grow: 1;
+}
+
+.alert-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 5px 0;
+}
+
+.alert-card.unread .alert-title {
+  color: #3a2de4;
+}
+
+.alert-message {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 10px 0;
+}
+
+.alert-meta {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 12px;
+  color: #999;
+}
+
+.alert-time, .alert-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.alert-amount {
+  font-weight: 600;
+  color: #333;
+}
+
+.unread-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+/* Specific Alert Styles (for the unread blue alert) */
+.alert-card[style*="#3a2de4"] {
+  background: #f7f9ff;
+}
+
+.alert-card[style*="#f44336"] {
+  background: #fff5f5;
+}

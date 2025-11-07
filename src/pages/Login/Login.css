@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" );
+
+.login-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+}
+
+/* Left section */
+.login-left {
+  flex: 1;
+  /* تدرج لوني مطابق للصورة */
+  background: linear-gradient(135deg, #3a2de4, #2a1dbf);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-logo {
+  text-align: center;
+  z-index: 2;
+}
+
+.logo-text {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 16px;
+  opacity: 0.9;
+  font-weight: 400;
+}
+
+/* Right section */
+.login-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-box {
+  width: 320px;
+  text-align: left; /* محاذاة النص إلى اليسار */
+}
+
+.login-box h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 5px;
+}
+
+.login-box p {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  transform: translateY(-50%);
+  color: #aaa; /* لون الأيقونة */
+  font-size: 18px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 15px 15px 15px 50px;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #3a2de4;
+}
+
+button {
+  width: 100%;
+  /* تدرج لوني مطابق لزر تسجيل الدخول */
+  background: linear-gradient(90deg, #5a32e9, #3a2de4);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: opacity 0.3s;
+  box-shadow: 0 4px 15px rgba(58, 45, 228, 0.3); /* ظل خفيف للزر */
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Decorations for the left side (الدوائر الزخرفية) */
+.left-decoration {
+  position: absolute;
+  bottom: -100px;
+  left: -100px;
+  width: 400px;
+  height: 400px;
+  z-index: 1;
+}
+
+.circle-1, .circle-2 {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+
+.circle-1 {
+  width: 100%;
+  height: 100%;
+}
+
+.circle-2 {
+  width: 80%;
+  height: 80%;
+  top: 10%;
+  left: 10%;
+}

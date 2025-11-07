@@ -1,0 +1,159 @@
+.admins-main {
+  flex: 1;
+  background-color: #f8f9fb;
+  padding: 40px 50px;
+  border-radius: 0 20px 20px 0;
+}
+
+.admins-header h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e1e2f;
+  margin-bottom: 4px;
+}
+
+.admins-header p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.admins-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.admins-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.admins-section-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e1e2f;
+}
+
+.admins-section-header p {
+  color: #777;
+}
+
+.add-admin-btn {
+  background-color: #3b1fe4;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.filters-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.filter-select {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #444;
+}
+
+.apply-filters-btn {
+  background-color: #f3f2ff;
+  border: 1px solid #d8d4ff;
+  border-radius: 10px;
+  padding: 10px 18px;
+  color: #3b1fe4;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.admins-table table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+}
+
+.admins-table th {
+  text-align: left;
+  color: #555;
+  font-weight: 600;
+  font-size: 14px;
+  padding-bottom: 10px;
+}
+
+.admins-table td {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.subtext {
+  color: #888;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.admin-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-info img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-badge.active {
+  background-color: #e6ffed;
+  color: #33b56b;
+}
+
+.status-badge.maintenance {
+  background-color: #fff6e6;
+  color: #ff9800;
+}
+
+.status-badge.disconnected {
+  background-color: #ffe6e6;
+  color: #f44336;
+}
+
+.action {
+  margin-right: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.action.view {
+  color: #3b1fe4;
+}
+
+.action.remove {
+  color: #f44336;
+}

@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+.terms-dashboard {
+  display: flex;
+  height: 100vh;
+  background: #f4f4f8;
+  font-family: "Poppins", sans-serif;
+}
+
+.terms-main {
+  flex: 1;
+  padding: 35px 40px;
+  overflow-y: auto;
+}
+
+.terms-header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1f1f1f;
+  margin: 0;
+}
+
+.terms-header p {
+  margin-top: 6px;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.terms-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.terms-card h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 22px;
+}
+
+.terms-label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.terms-textarea {
+  width: 100%;
+  min-height: 350px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 14px;
+  font-size: 15px;
+  background: #fafafa;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.terms-textarea:focus {
+  outline: none;
+  border-color: #6a5af9;
+  background: #fff;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.cancel-btn,
+.save-btn {
+  padding: 10px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+}
+
+.cancel-btn {
+  background: #e5e5e5;
+  color: #444;
+}
+
+.cancel-btn:hover {
+  background: #dcdcdc;
+}
+
+.save-btn {
+  background: #6a5af9;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.save-btn:hover {
+  background: #5545e3;
+}

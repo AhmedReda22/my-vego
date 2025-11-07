@@ -1,0 +1,493 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" );
+
+/* General Layout (Shared with Dashboard) */
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  background: #f8f9fc;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Sidebar (Copied from previous designs for consistency) */
+.sidebar {
+  width: 260px;
+  background: #3a2de4;
+  color: white;
+  padding: 20px 0;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-logo {
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.sidebar-subtitle {
+  font-size: 14px;
+  text-align: center;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0 20px;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+  font-weight: 500;
+}
+
+.sidebar li svg {
+  font-size: 18px;
+}
+
+.sidebar li:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar li.active {
+  background: white;
+  color: #3a2de4;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar li.has-submenu {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sidebar li.has-submenu .submenu-arrow {
+  font-size: 12px;
+  transform: rotate(90deg);
+}
+
+/* Main Content */
+.notifications-main {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.notifications-main header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.notifications-main header p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Send New Notification Card */
+.send-notification-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+.send-notification-card h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group select,
+.form-group textarea {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.form-group input[type="text"]:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #3a2de4;
+}
+
+.form-group select {
+  appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="%23333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>' );
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  padding-right: 35px;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.file-upload .file-input-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #f8f9fc;
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.file-upload .file-input-wrapper input[type="file"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.file-upload .file-input-wrapper svg {
+  margin-right: 8px;
+  color: #3a2de4;
+}
+
+.form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.cancel-btn, .send-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.cancel-btn {
+  background: white;
+  color: #666;
+  border: 1px solid #ddd;
+}
+
+.send-btn {
+  background: #3a2de4;
+  color: white;
+  border: none;
+}
+
+/* Notifications History Card */
+.notifications-history-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+.notifications-history-card h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.history-header {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.history-header .search-box {
+  flex: 0 0 300px;
+  position: relative;
+}
+
+.history-header .search-box input {
+  width: 100%;
+  padding: 10px 15px 10px 40px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+.history-header .search-box .search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+.history-header .filter-dropdown {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: white;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="%23333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>' );
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 30px;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.history-table th {
+  text-align: left;
+  color: #666;
+  font-weight: 500;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.history-table td {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+  color: #333;
+}
+
+.history-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.notification-type, .delivery-status {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Notification Type Colors */
+.type-warning {
+  background-color: #fffbe6;
+  color: #ffc107;
+}
+
+.type-info {
+  background-color: #e6f0ff;
+  color: #007bff;
+}
+
+.type-promotion {
+  background-color: #ffe6ff;
+  color: #9c27b0;
+}
+
+/* Delivery Status Colors */
+.status-delivered {
+  background-color: #e6ffe6;
+  color: #28a745;
+}
+
+.status-pending {
+  background-color: #fff0e6;
+  color: #ff9800;
+}
+
+.action-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.action-icon {
+  cursor: pointer;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.view-icon {
+  color: #3a2de4;
+}
+
+.delete-icon {
+  color: #f44336;
+}
+
+/* Notification Preferences Card */
+.notification-preferences-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.notification-preferences-card h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.preference-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.preference-item:last-of-type {
+  border-bottom: none;
+  margin-bottom: 20px;
+}
+
+.pref-details h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.pref-details p {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+}
+
+/* Toggle Switch Styles */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 24px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #3a2de4;
+}
+
+input:checked + .slider:before {
+  transform: translateX(16px);
+}
+
+.slider.round {
+  border-radius: 24px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+.save-settings-btn {
+  background: #3a2de4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.save-settings-btn:hover {
+  background: #2a1dbf;
+}
+/* Tabs container */
+.notifications-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Each tab button */
+.tab-btn {
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #000; /* ✅ اللون الأسود للتاب الغير Active */
+  font-weight: 600;
+  border-radius: 8px 8px 0 0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect for inactive tabs */
+.tab-btn:hover {
+  background-color: #f2f2f2;
+}
+
+/* Active tab style */
+.tab-btn.active {
+  background-color: #3a2de4; /* أو اللون الأساسي في تصميمك */
+  color: #fff; /* ✅ اللون الأبيض للتاب النشط */
+}
